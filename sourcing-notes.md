@@ -1,0 +1,1 @@
+Public supplier listings: https://www.godropship.co.uk/pet-supplies-c241 and https://www.godropship.co.uk/love_pets.html. Retail prices provisional; stock, shipping, VAT treatment, image rights and safety pending. No live orders.
